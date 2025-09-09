@@ -1,0 +1,198 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>APISAEK</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+    <!--NAV-->
+    <nav class="bg-green-100 fixed top-0 w-full z-50 shadow">
+        <div class="max-w-screen-xl flex items-center justify-between mx-auto px-4 h-auto md:h-14 py-2 md:py-0">
+            
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="img/logoCuyNegro.jpg" class="h-8 rounded" alt="APISEAK Logo" />
+                <span class="self-center text-lg font-bold text-slate-700">APISAEK</span>
+            </a>
+
+            <!-- Botón hamburguesa en móviles -->
+            <button data-collapse-toggle="navbar-default" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-slate-600 rounded-lg md:hidden hover:bg-green-200 focus:outline-none"
+                aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Abrir menú</span>
+                <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+            <!-- Menú -->
+            <div class="hidden w-full md:flex md:w-auto" id="navbar-default">
+                <ul class="flex flex-col md:flex-row md:space-x-4 mt-3 md:mt-0 font-bold text-slate-700">
+                    <li>
+                        <a href="index.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-house mr-2"></i> Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="galeria.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-images mr-2"></i> Galeria
+                        </a>
+                    </li>
+                    <li>
+                        <a href="eventos.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-bell mr-2"></i> Eventos
+                        </a>
+                    </li>
+
+                    <!-- Aprende con dropdown -->
+                    <li class="relative">
+                        <button id="dropdownAprendeButton" data-dropdown-toggle="dropdownAprende"
+                            class="flex items-center w-full px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-graduation-cap mr-2"></i> Aprende
+                            <svg class="w-2.5 h-2.5 ml-2" aria-hidden="true" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="m1 1 4 4 4-4" />
+                            </svg>
+                        </button>
+                        <!-- Dropdown -->
+                        <div id="dropdownAprende"
+                            class="z-20 hidden bg-green-100 md:absolute md:w-44 w-full divide-y divide-gray-100 rounded-lg shadow">
+                            <ul class="py-2 text-sm text-slate-700">
+                                <li><a href="niveles.html" class="block px-4 py-2 hover:bg-green-200">Niveles</a></li>
+                                <li><a href="videos.html" class="block px-4 py-2 hover:bg-green-200">Videos</a></li>
+                                <li><a href="historias.html" class="block px-4 py-2 hover:bg-green-200">Historias</a></li>
+                                <li><a href="musica.html" class="block px-4 py-2 hover:bg-green-200">Musicas</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li>
+                        <a href="libros.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-book mr-2"></i> Libros
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--TODO EL CONTENIDO AQUI-->
+    <main class="pt-24 pb-40 max-w-6xl mx-auto px-4">
+    <!-- Título -->
+    <h1 class="text-3xl md:text-4xl font-extrabold text-center text-green-900 mb-10 tracking-tight drop-shadow">Cerámica Mochica</h1>
+
+    <!-- Sección combinada: texto a la izquierda, galería a la derecha -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center mb-14">
+        <!-- Texto centrado -->
+        <div class="flex flex-col justify-center items-center md:items-start text-gray-700 leading-relaxed bg-green-50 rounded-2xl shadow-inner p-8 h-full">
+            <p class="text-justify text-base md:text-lg mb-6">
+                La <span class="font-semibold text-green-800">cerámica mochica</span> destaca por su calidad artística y técnica, siendo una de las más importantes del antiguo Perú. Los Mochicas representaron en sus piezas escenas de la vida diaria, rituales, mitos y figuras humanas y animales, con gran realismo y expresividad.
+            </p>
+            <p class="text-justify text-base md:text-lg">
+                Estas cerámicas cumplían funciones estéticas, ceremoniales y funerarias. Entre ellas sobresalen los <span class="font-semibold text-green-800">huacos retratos</span> y los huacos eróticos, que reflejan aspectos de la fertilidad, la muerte y la cosmovisión mochica.
+            </p>
+        </div>
+        <!-- Galería vertical a la derecha -->
+        <div class="grid grid-cols-2 gap-4 bg-red-900">
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+                <img src="galeria/ceramica/1.jpg" alt="Cerámica 1" class="w-auto h-40 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+                <span class="mt-2 text-xs text-slate-500">Pieza 1</span>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+                <img src="galeria/ceramica/2.jpg" alt="Cerámica 2" class="w-auto h-36 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+                <span class="mt-2 text-xs text-slate-500">Pieza 2</span>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+                <img src="galeria/ceramica/3.jpg" alt="Cerámica 3" class="w-28 h-40 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+                <span class="mt-2 text-xs text-slate-500">Pieza 3</span>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+                <img src="galeria/ceramica/4.jpg" alt="Cerámica 4" class="w-auto h-40 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+                <span class="mt-2 text-xs text-slate-500">Pieza 4</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Segunda fila de galería -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 bg-red-900">
+        <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+            <img src="galeria/ceramica/5.jpg" alt="Cerámica 5" class="w-auto h-40 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+            <span class="mt-2 text-xs text-slate-500">Pieza 5</span>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+            <img src="galeria/ceramica/6.jpg" alt="Cerámica 6" class="w-auto h-40 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+            <span class="mt-2 text-xs text-slate-500">Pieza 6</span>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-3 flex flex-col items-center group">
+            <img src="galeria/ceramica/8.jpg" alt="Cerámica 7" class="w-auto h-40 object-cover rounded-xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition duration-300 cursor-pointer" onclick="mostrarImagen(this.src, this.alt)">
+            <span class="mt-2 text-xs text-slate-500">Pieza 7</span>
+        </div>
+    </div>
+
+    <!-- Modal para mostrar imagen completa -->
+    <div id="modalImagen" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-[9999] hidden">
+        <div class="relative">
+            <button onclick="cerrarModal()" class="absolute top-2 right-2 bg-white rounded-full p-2 shadow hover:bg-red-500 hover:text-white transition">
+                <i class="fa fa-times"></i>
+            </button>
+            <img id="imgModalGrande" src="" alt="" class="h-[70vh] max-w-[90vw] rounded-xl shadow-2xl border-4 border-white object-contain">
+            <div id="imgModalCaption" class="text-center text-white mt-4 text-sm"></div>
+        </div>
+    </div>
+</main>
+
+<script>
+function mostrarImagen(src, alt) {
+    document.getElementById('imgModalGrande').src = src;
+    document.getElementById('imgModalGrande').alt = alt;
+    document.getElementById('imgModalCaption').textContent = alt;
+    document.getElementById('modalImagen').classList.remove('hidden');
+}
+function cerrarModal() {
+    document.getElementById('modalImagen').classList.add('hidden');
+}
+// Cerrar modal con ESC
+document.addEventListener('keydown', function(e) {
+    if (e.key === "Escape") cerrarModal();
+});
+// Cerrar modal al hacer click fuera de la imagen
+document.getElementById('modalImagen').addEventListener('click', function(e) {
+    if (e.target === this) cerrarModal();
+});
+</script>
+   
+    <!--footer-->
+    <footer class="bg-green-100 shadow-sm dark:bg-gray-900 fixed bottom-0 w-full z-50">
+        <div class="w-full px-6 py-3 md:py-4">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+                <a href="#" class="flex items-center mb-2 sm:mb-0 space-x-3 rtl:space-x-reverse">
+                    <img src="img/logoCuyBlanco.jpg" class="h-8 rounded" alt="APISEAK Logo" />
+                    <span class="s0elf-center text-xl font-semibold whitespace-nowrap text-slate-700 dark:text-white">
+                        APISAEK
+                    </span>
+                </a>
+                <ul class="flex flex-wrap items-center mb-2 text-sm font-medium text-slate-600 sm:mb-0 dark:text-gray-400">
+                    <li><a href="#" class="hover:text-green-700 me-4 md:me-6">About</a></li>
+                    <li><a href="#" class="hover:text-green-700 me-4 md:me-6">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-green-700 me-4 md:me-6">Licensing</a></li>
+                    <li><a href="#" class="hover:text-green-700">Contact</a></li>
+                </ul>
+            </div>
+            <hr class="my-3 border-gray-300 dark:border-gray-700" />
+            <span class="block text-xs text-slate-600 sm:text-center dark:text-gray-400">
+                © 2025 <a href="#" class="hover:text-green-700 font-semibold">APISEAK.COM</a>. All Rights Reserved.
+            </span>
+        </div>
+    </footer>
+</body>
+</html>

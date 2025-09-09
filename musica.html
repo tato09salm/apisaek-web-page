@@ -1,0 +1,353 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>APISAEK</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+    <!--NAV-->
+    <nav class="bg-green-100 fixed top-0 w-full z-50 shadow">
+        <div class="max-w-screen-xl flex items-center justify-between mx-auto px-4 h-auto md:h-14 py-2 md:py-0">
+            
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="img/logoCuyNegro.jpg" class="h-8 rounded" alt="APISEAK Logo" />
+                <span class="self-center text-lg font-bold text-slate-700">APISAEK</span>
+            </a>
+
+            <!-- Botón hamburguesa en móviles -->
+            <button data-collapse-toggle="navbar-default" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-slate-600 rounded-lg md:hidden hover:bg-green-200 focus:outline-none"
+                aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Abrir menú</span>
+                <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+            <!-- Menú -->
+            <div class="hidden w-full md:flex md:w-auto" id="navbar-default">
+                <ul class="flex flex-col md:flex-row md:space-x-4 mt-3 md:mt-0 font-bold text-slate-700">
+                    <li>
+                        <a href="index.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-house mr-2"></i> Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="galeria.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-images mr-2"></i> Galeria
+                        </a>
+                    </li>
+                    <li>
+                        <a href="eventos.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-bell mr-2"></i> Eventos
+                        </a>
+                    </li>
+
+                    <!-- Aprende con dropdown -->
+                    <li class="relative">
+                        <button id="dropdownAprendeButton" data-dropdown-toggle="dropdownAprende"
+                            class="flex items-center w-full px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-graduation-cap mr-2"></i> Aprende
+                            <svg class="w-2.5 h-2.5 ml-2" aria-hidden="true" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="m1 1 4 4 4-4" />
+                            </svg>
+                        </button>
+                        <!-- Dropdown -->
+                        <div id="dropdownAprende"
+                            class="z-20 hidden bg-green-100 md:absolute md:w-44 w-full divide-y divide-gray-100 rounded-lg shadow">
+                            <ul class="py-2 text-sm text-slate-700">
+                                <li><a href="#" class="block px-4 py-2 hover:bg-green-200">Niveles</a></li>
+                                <li><a href="videos.html" class="block px-4 py-2 hover:bg-green-200">Videos</a></li>
+                                <li><a href="historias.html" class="block px-4 py-2 hover:bg-green-200">Historias</a></li>
+                                <li><a href="musica.html" class="block px-4 py-2 hover:bg-green-200">Musicas</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li>
+                        <a href="libros.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+                            <i class="fa-solid fa-book mr-2"></i> Libros
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!--TODO EL CONTENIDO AQUI-->
+    <!-- GALERIA DE MUSICA -->
+<!-- GALERIA DE MUSICA -->
+    <section class="max-w-5xl mx-auto px-6 py-12 mt-10">
+        <h2 class="text-3xl font-bold text-center text-slate-800 mb-10">🎶 Música Mochica</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Canción 1 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 1</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn1" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress1" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time1" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio1" src="soung/mochica 1 (online-audio-converter.com).mp3"></audio>
+            </div>
+
+            <!-- Canción 2 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 2</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn2" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress2" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time2" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio2" src="soung/mochica1.mp3"></audio>
+            </div>
+
+            <!-- Canción 3 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 3</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn3" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress3" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time3" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio3" src="soung/mochica 3 (online-audio-converter.com).mp3"></audio>
+            </div>
+
+            <!-- Canción 4 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 4</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn4" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress4" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time4" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio4" src="soung/mochica 4 (online-audio-converter.com).mp3"></audio>
+            </div>
+
+            <!-- Canción 5 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 5</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn5" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress5" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time5" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio5" src="soung/mpchica 5 (online-audio-converter.com).mp3"></audio>
+            </div>
+
+            <!-- Canción 6 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 6</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn6" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress6" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time6" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio6" src="soung/mpchica 5 (online-audio-converter.com).mp3"></audio>
+            </div>
+
+            <!-- Canción 7 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 7</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn7" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress7" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time7" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio7" src="soung/ddesigns.co.za - Pre-Columbian Style Flute Music - Mochica Trail (320 KBps).mp3"></audio>
+            </div>
+
+            <!-- Canción 8 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 8</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn8" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress8" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time8" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio8" src="soung/ddesigns.co.za - Pre-Columbian Style Flute Music - Mochica Trail (320 KBps) (1).mp3"></audio>
+            </div>
+
+            <!-- Canción 9 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 9</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn9" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress9" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time9" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio9" src="soung/ddesigns.co.za - Pre-Columbian Stlyle Flute Music - Shamanic Journey ( Mochica video) (320 KBps) (1).mp3"></audio>
+            </div>
+
+            <!-- Canción 10 -->
+            <div class="bg-green-50 p-4 rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold text-slate-700">Mochica 10</h3>
+                <p class="text-sm text-slate-500 mb-3">Tradición Mochica</p>
+                <div class="flex items-center gap-4">
+                    <button id="btn10" class="text-green-700 hover:text-green-900 text-3xl">
+                        <i class="fa-solid fa-play-circle"></i>
+                    </button>
+                    <input type="range" id="progress10" value="0" step="1" class="w-full accent-green-700">
+                    <span id="time10" class="text-sm text-slate-500 w-12">0:00</span>
+                </div>
+                <audio id="audio10" src="soung/ddesigns.co.za - Objetos sonoros en San José de Moro - Cultura Moche - Perú (320 KBps) (1).mp3"></audio>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Crear controladores para cada canción (1-10)
+            for (let i = 1; i <= 10; i++) {
+                // Obtener elementos
+                const btn = document.getElementById(`btn${i}`);
+                const progress = document.getElementById(`progress${i}`);
+                const audio = document.getElementById(`audio${i}`);
+                const timeDisplay = document.getElementById(`time${i}`);
+                
+                // Verificar si los elementos existen
+                if (!btn || !progress || !audio) {
+                    console.warn(`Elementos para la canción ${i} no encontrados`);
+                    continue;
+                }
+                
+                // Configurar el audio
+                audio.addEventListener('loadedmetadata', function() {
+                    progress.max = Math.floor(audio.duration);
+                });
+                
+                // Reproducir/pausar al hacer clic en el botón
+                btn.addEventListener('click', function() {
+                    if (audio.paused) {
+                        // Pausar todos los demás audios
+                        pauseAllAudios(i);
+                        audio.play();
+                        btn.innerHTML = '<i class="fa-solid fa-pause-circle"></i>';
+                    } else {
+                        audio.pause();
+                        btn.innerHTML = '<i class="fa-solid fa-play-circle"></i>';
+                    }
+                });
+                
+                // Actualizar barra de progreso mientras se reproduce
+                audio.addEventListener('timeupdate', function() {
+                    if (!isNaN(audio.duration)) {
+                        progress.value = Math.floor(audio.currentTime);
+                        updateTimeDisplay(audio.currentTime, audio.duration, timeDisplay);
+                    }
+                });
+                
+                // Cambiar posición de reproducción al arrastrar la barra
+                progress.addEventListener('input', function() {
+                    audio.currentTime = progress.value;
+                    updateTimeDisplay(audio.currentTime, audio.duration, timeDisplay);
+                });
+                
+                // Reiniciar icono cuando termina la reproducción
+                audio.addEventListener('ended', function() {
+                    btn.innerHTML = '<i class="fa-solid fa-play-circle"></i>';
+                    progress.value = 0;
+                    timeDisplay.textContent = '0:00';
+                });
+            }
+            
+            // Función para pausar todos los audios excepto el actual
+            function pauseAllAudios(currentIndex) {
+                for (let i = 1; i <= 10; i++) {
+                    if (i !== currentIndex) {
+                        const otherAudio = document.getElementById(`audio${i}`);
+                        const otherBtn = document.getElementById(`btn${i}`);
+                        
+                        if (otherAudio && !otherAudio.paused) {
+                            otherAudio.pause();
+                            if (otherBtn) {
+                                otherBtn.innerHTML = '<i class="fa-solid fa-play-circle"></i>';
+                            }
+                        }
+                    }
+                }
+            }
+            
+            // Función para formatear el tiempo en mm:ss
+            function formatTime(seconds) {
+                const mins = Math.floor(seconds / 60);
+                const secs = Math.floor(seconds % 60);
+                return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+            }
+            
+            // Función para actualizar la visualización del tiempo
+            function updateTimeDisplay(currentTime, duration, element) {
+                if (element) {
+                    element.textContent = `${formatTime(currentTime)} / ${formatTime(duration)}`;
+                }
+            }
+        });
+    </script>
+
+<div class="h-24"></div>
+
+    <!--footer-->
+    <footer class="bg-green-100 shadow-sm dark:bg-gray-900 fixed bottom-0 w-full z-50">
+        <div class="w-full px-6 py-3 md:py-4">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+                <a href="#" class="flex items-center mb-2 sm:mb-0 space-x-3 rtl:space-x-reverse">
+                    <img src="img/logoCuyBlanco.jpg" class="h-8 rounded" alt="APISEAK Logo" />
+                    <span class="s0elf-center text-xl font-semibold whitespace-nowrap text-slate-700 dark:text-white">
+                        APISAEK
+                    </span>
+                </a>
+                <ul class="flex flex-wrap items-center mb-2 text-sm font-medium text-slate-600 sm:mb-0 dark:text-gray-400">
+                    <li><a href="#" class="hover:text-green-700 me-4 md:me-6">About</a></li>
+                    <li><a href="#" class="hover:text-green-700 me-4 md:me-6">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-green-700 me-4 md:me-6">Licensing</a></li>
+                    <li><a href="#" class="hover:text-green-700">Contact</a></li>
+                </ul>
+            </div>
+            <hr class="my-3 border-gray-300 dark:border-gray-700" />
+            <span class="block text-xs text-slate-600 sm:text-center dark:text-gray-400">
+                © 2025 <a href="#" class="hover:text-green-700 font-semibold">APISAEK.COM</a>. All Rights Reserved.
+            </span>
+        </div>
+    </footer>
+</body>
+</html>
+

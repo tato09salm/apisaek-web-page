@@ -1,0 +1,358 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>APISAEK</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-white ">
+
+  <!--NAV-->
+  <nav class="bg-green-100 fixed top-0 w-full z-50 shadow">
+    <div class="max-w-screen-xl flex items-center justify-between mx-auto px-4 h-auto md:h-14 py-2 md:py-0">
+
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center space-x-2">
+        <img src="img/logoCuyNegro.jpg" class="h-8 rounded" alt="APISEAK Logo" />
+        <span class="self-center text-lg font-bold text-slate-700">APISAEK</span>
+      </a>
+
+      <!-- Botón hamburguesa en móviles -->
+      <button data-collapse-toggle="navbar-default" type="button"
+        class="inline-flex items-center p-2 w-10 h-10 justify-center text-slate-600 rounded-lg md:hidden hover:bg-green-200 focus:outline-none"
+        aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Abrir menú</span>
+        <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <!-- Menú -->
+      <div class="hidden w-full md:flex md:w-auto" id="navbar-default">
+        <ul class="flex flex-col md:flex-row md:space-x-4 mt-3 md:mt-0 font-bold text-slate-700">
+          <li>
+            <a href="index.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+              <i class="fa-solid fa-house mr-2"></i> Home
+            </a>
+          </li>
+          <li>
+            <a href="galeria.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+              <i class="fa-solid fa-images mr-2"></i> Galeria
+            </a>
+          </li>
+          <li>
+            <a href="eventos.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+              <i class="fa-solid fa-bell mr-2"></i> Eventos
+            </a>
+          </li>
+
+          <!-- Aprende con dropdown -->
+          <li class="relative">
+            <button id="dropdownAprendeButton" data-dropdown-toggle="dropdownAprende"
+              class="flex items-center w-full px-3 py-2 hover:bg-slate-100 rounded-lg">
+              <i class="fa-solid fa-graduation-cap mr-2"></i> Aprende
+              <svg class="w-2.5 h-2.5 ml-2" aria-hidden="true" fill="none" viewBox="0 0 10 6">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="m1 1 4 4 4-4" />
+              </svg>
+            </button>
+            <!-- Dropdown -->
+            <div id="dropdownAprende"
+              class="z-20 hidden bg-green-100 md:absolute md:w-44 w-full divide-y divide-gray-100 rounded-lg shadow">
+              <ul class="py-2 text-sm text-slate-700">
+                <li><a href="niveles.html" class="block px-4 py-2 hover:bg-green-200">Niveles</a></li>
+                <li><a href="videos.html" class="block px-4 py-2 hover:bg-green-200">Videos</a></li>
+                <li><a href="historias.html" class="block px-4 py-2 hover:bg-green-200">Historias</a></li>
+                <li><a href="musica.html" class="block px-4 py-2 hover:bg-green-200">Musicas</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li>
+            <a href="libros.html" class="flex items-center px-3 py-2 hover:bg-slate-100 rounded-lg">
+              <i class="fa-solid fa-book mr-2"></i> Libros
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- CONTENIDO -->
+  <main class="max-w-3xl mx-auto mt-20 mb-24 px-4 ">
+    <h1 class="text-2xl font-bold text-slate-700 mb-4 text-green-900 text-center">Material de Aprendizaje - Nivel Básico </h1>
+
+    <div id="accordion" class="space-y-3">
+      <!-- Sesion 01 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion1" aria-expanded="false" aria-controls="sesion1">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 01: ABECEDARIO</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion1" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/abecedario APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Abecedario APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 02 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion2" aria-expanded="false" aria-controls="sesion2">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 02: VOCALES</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion2" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/vocales APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Vocales APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 03 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion3" aria-expanded="false" aria-controls="sesion3">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 03: ALIMENTOS</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion3" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/alimentos APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Alimentos APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 04 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion4" aria-expanded="false" aria-controls="sesion4">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 04: ANIMALES</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion4" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/animales APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Animales APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 05 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion5" aria-expanded="false" aria-controls="sesion5">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 05: COLORES</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion5" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/colores APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Colores APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 06 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion6" aria-expanded="false" aria-controls="sesion6">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 06: SALUDOS</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion6" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/saludos APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Saludos APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 07 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion7" aria-expanded="false" aria-controls="sesion7">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 07: PARTES DEL CUERPO</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion7" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/partes del cuerpo APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Partes del cuerpo APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 08 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion8" aria-expanded="false" aria-controls="sesion8">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 08: NÚMEROS 1-10</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion8" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/numeros del 1-10  APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Números del 1-10 APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 09 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion9" aria-expanded="false" aria-controls="sesion9">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 09: NÚMEROS COMPLETOS</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion9" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/numeros completos APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Números completos APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 10 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion10" aria-expanded="false" aria-controls="sesion10">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 10: FAMILIA</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion10" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/familia APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Familia APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Sesion 11 -->
+      <div class="border border-gray-300 rounded-lg shadow-sm">
+        <button type="button"
+          class="flex justify-between items-center w-full p-4 font-semibold text-slate-700 bg-green-50 hover:bg-green-100 rounded-t-lg"
+          data-accordion-target="#sesion11" aria-expanded="false" aria-controls="sesion11">
+          <span><i class="fa-solid fa-caret-right mr-2"></i> SESION 11: MESES</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div id="sesion11" class="hidden p-4 bg-white border-t border-gray-200">
+          <ul class="space-y-2">
+            <li>
+              <a href="niveles/basico/meses APISAEK.pdf" target="_blank"
+                class="flex items-center text-blue-600 hover:underline">
+                <i class="fa-solid fa-file-pdf mr-2 text-red-500"></i> Meses APISAEK (PDF)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <div class="h-24"></div>
+
+
+
+
+
+
+  <!--footer-->
+  <footer class="bg-green-100 shadow-sm dark:bg-gray-900 fixed bottom-0 w-full z-50">
+    <div class="w-full px-6 py-3 md:py-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+        <a href="#" class="flex items-center mb-2 sm:mb-0 space-x-3 rtl:space-x-reverse">
+          <img src="img/logoCuyBlanco.jpg" class="h-8 rounded" alt="APISEAK Logo" />
+          <span class="s0elf-center text-xl font-semibold whitespace-nowrap text-slate-700 dark:text-white">
+            APISAEK
+          </span>
+        </a>
+        <ul class="flex flex-wrap items-center mb-2 text-sm font-medium text-slate-600 sm:mb-0 dark:text-gray-400">
+          <li><a href="#" class="hover:text-green-700 me-4 md:me-6">About</a></li>
+          <li><a href="#" class="hover:text-green-700 me-4 md:me-6">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-green-700 me-4 md:me-6">Licensing</a></li>
+          <li><a href="#" class="hover:text-green-700">Contact</a></li>
+        </ul>
+      </div>
+      <hr class="my-3 border-gray-300 dark:border-gray-700" />
+      <span class="block text-xs text-slate-600 sm:text-center dark:text-gray-400">
+        © 2025 <a href="#" class="hover:text-green-700 font-semibold">APISAEK.COM</a>. All Rights Reserved.
+      </span>
+    </div>
+  </footer>
+
+
+  <script src="app/imagenes.js"></script>
+
+  <script src="app/acordeon.js"></script>
+
+
+
+</body>
+
+</html>
